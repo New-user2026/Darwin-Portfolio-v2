@@ -1,0 +1,673 @@
+/* Import fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Universal reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General website styling */
+body {
+    background-color: #101114;
+    color: #FFFFFF;
+    font-family: 'Poppins', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    list-style: none;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+    nav a.active {
+        color: #3B82F6;
+    }
+
+
+
+
+nav > a {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3B82F6;
+    letter-spacing: 1px;
+}
+
+/* Home Section */
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    max-width: 1300px;
+    min-height: auto;
+    margin: 0 auto;
+    padding: 40px 20px;
+
+    gap: 50px;
+}
+
+#home > div:first-child {
+    flex: 1;
+}
+
+/* Home Section Text */
+
+#home h1 {
+    font-size: 52px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#home h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #3B82F6;
+    margin-bottom: 20px;
+}
+
+#home p {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Profile Picture */
+
+#home img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #33363D;
+}
+
+
+/* Home Section Buttons */
+
+#home a {
+    display: inline-block;
+    padding: 12px 24px;
+    margin-right: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+/* Primary Button */
+#home a:first-of-type {
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    border: 1px solid #3B82F6;
+}
+
+/* Secondary Button */
+#home a:last-of-type {
+    background-color: transparent;
+    color: #3B82F6;
+    border: 1px solid #3B82F6;
+}
+
+
+/* About Section */
+
+#about {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+#about h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #FFFFFF;
+}
+
+/* About Section Paragraphs */
+
+#about p {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 850px;
+}
+
+/* Projects Section */
+
+#projects {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+/* Projects Section Heading */
+
+#projects h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+/* Projects Section Paragraph */
+
+#projects > p {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+/* Projects Cards */
+
+#projects > div {
+    background-color: #1A1C20;
+    border: 1px solid #33363D;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+
+    /* Projects Card Hover Effect */
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+    #projects > div:nth-of-type(1) {
+        transition-delay: 0.1s;
+    }
+
+    #projects > div:nth-of-type(2) {
+        transition-delay: 0.2s;
+    }
+
+    #projects > div:nth-of-type(3) {
+        transition-delay: 0.3s;
+    }
+
+/* Projects Card Headings */
+
+#projects > div h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #3B82F6;
+    margin-bottom: 12px;
+}
+/* Projects Card Paragraphs */
+
+#projects > div p {
+    color: #A1A1AA;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Certificates Section */
+
+#certificates {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+/* Certificates Heading */
+
+#certificates h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+/* Certificates Description */
+
+#certificates > p {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+/* Certificates Gallery */
+
+.certificates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
+    gap: 25px;
+}
+
+/* Certificate Card */
+
+.certificate-card {
+    background-color: #1A1C20;
+    border: 1px solid #33363D;
+    border-radius: 12px;
+    padding: 20px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+    .certificate-card:nth-child(1) {
+        transition-delay: 0.1s;
+    }
+
+    .certificate-card:nth-child(2) {
+        transition-delay: 0.2s;
+    }
+
+    .certificate-card:nth-child(3) {
+        transition-delay: 0.3s;
+    }
+
+/* Certificate Image */
+
+.certificate-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+/* Certificate Title */
+
+.certificate-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+/* Certificate Issuer */
+
+.certificate-card p {
+    color: #A1A1AA;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* View Certificate Button */
+
+.certificate-card a {
+    display: inline-block;
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+/* Button Hover */
+
+.certificate-card a:hover {
+    background-color: #2563EB;
+}
+/* Contact Section */
+
+#contact {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+/* Contact Section Heading */
+
+#contact h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+/* Contact Description */
+
+
+#contact > p:not(:first-child) {
+    color: #A1A1AA;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+/* Contact Section Label */
+
+#contact > p:first-child {
+    color: #3B82F6;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* Contact Form */
+
+#contact form {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #1A1C20;
+    border: 1px solid #33363D;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+/* Contact Form Labels */
+
+#contact form label {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Contact Form Input Fields */
+
+#contact input {
+    background-color: #101114;
+    color: #FFFFFF;
+    border: 1px solid #33363D;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+#contact input:focus {
+    border-color: #3B82F6;
+}
+
+/* Contact Form Textarea */
+
+#contact textarea {
+    background-color: #101114;
+    color: #FFFFFF;
+    border: 1px solid #33363D;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    min-height: 120px;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+#contact textarea:focus {
+    border-color: #3B82F6;
+}
+
+/* Contact Form Button */
+
+#contact button {
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#contact button:hover {
+    background-color: #2563EB;
+}
+/* Social Media Icons Container */
+
+#contact > div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Remove default link styling */
+
+#contact > div a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    line-height: 0;
+}
+/* Social Media Icons */
+
+#contact > div img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+
+#contact > div a:first-child img {
+    filter: brightness(0) invert(1);
+}
+
+/* Smooth Scrolling */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* CSS for smaller screens goes here */
+@media (max-width: 768px) {
+    #home img {
+        width: 280px;
+        height: 280px;
+    }
+    #home a {
+        margin: 5px;
+    }
+    /* Mobile Section Spacing */
+
+    #about,
+    #projects,
+    #certificates,
+    #contact {
+        padding: 50px 20px;
+    }
+    /* Mobile Project Cards */
+
+    #projects > div {
+        padding: 20px;
+        margin-bottom: 15px;
+    }
+    /* Mobile Contact Form */
+
+    #contact form {
+        width: 100%;
+        padding: 20px;
+    }
+    #contact > div {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    #contact > div img {
+        width: 30px;
+        height: 30px;
+    }
+    /* Mobile Heading Sizes */
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    #about h2,
+    #projects h2,
+    #certificates h2,
+    #contact h2 {
+        font-size: 26px;
+    }
+    /* Responsive Design for Home Section Especially when using phone or other gadgets*/
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+/* Responsive Navigation */
+
+    nav {
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #home img {
+        width: 280px;
+        height: 280px;
+        max-width: 100%;
+    }
+        
+}
+
+/* Hover effects for devices with a mouse */
+@media (hover: hover) and (pointer: fine) {
+
+    nav a:hover {
+        color: #3B82F6;
+    }
+
+    #home a:first-of-type:hover {
+        background-color: transparent;
+        color: #3B82F6;
+    }
+
+    #home a:last-of-type:hover {
+        background-color: #3B82F6;
+        color: #FFFFFF;
+    }
+
+    #projects > div:hover {
+        transform: translateY(-5px);
+        border-color: #3B82F6;
+    }
+
+    #contact > div img:hover {
+        transform: translateY(-5px);
+    }
+}
+
+/* Touch feedback for mobile devices */
+@media (hover: none) {
+
+    #home a:active,
+    #contact button:active {
+        opacity: 0.7;
+        transform: scale(0.97);
+    }
+
+    #projects > div:active {
+        border-color: #3B82F6;
+    }
+
+    /* Certificate Card Touch Effect */
+
+    .certificate-card:active {
+        border-color: #3B82F6;
+        transform: translateY(-3px);
+    }
+}
+/* Cursor-following Blue Spotlight */
+
+@media (hover: hover) and (pointer: fine) {
+
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+
+    background:
+        radial-gradient(
+            circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+            rgba(59, 130, 246, 0.18),
+            transparent 220px
+        ),
+        repeating-conic-gradient(
+            rgba(59, 130, 246, 0.18) 0% 25%,
+            transparent 0% 50%
+        ) 0 0 / 8px 8px;
+    mask-image: radial-gradient(
+        circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        black 0,
+        black 80px,
+        transparent 220px
+    );
+
+    -webkit-mask-image: radial-gradient(
+        circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        black 0,
+        black 80px,
+        transparent 220px
+    );
+    }
+
+    main {
+        position: relative;
+        z-index: 1;
+    }
+    .certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: #3B82F6;
+    }
+}
+/* Scroll Reveal Animation */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+
